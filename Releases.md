@@ -3,8 +3,8 @@ Stable releases
 | Release Date| Commit  | Api Ver | Nano S | Nano S Plus | Remarks |
 |---|---|---|---|---|---|
 | 2023-01-23| 58704c5cf328c47e8bde59a165c3c1d93d6c7244  | 3 | [download](https://github.com/BeamMW/app-beam/files/10475776/58704c5-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10475779/58704c5-nanosp.zip) | |
+| 2023-01-29| bc7585a346d15061b42d7706f39b68b9b395c573  | 3 | [download](https://github.com/BeamMW/app-beam/files/10529521/bc7585a-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10529522/bc7585a-nanosp.zip) | |
 | |   |   |   |   | |
-
 
 # Installation instructions for Ledger devices
 
