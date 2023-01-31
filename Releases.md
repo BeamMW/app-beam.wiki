@@ -1,4 +1,32 @@
-Stable releases
+# Supported devices
+
+## Ledger
+
+Ledger allows for 3rd-party developers to develop embedded apps that support custom coins. The app should be submitted for official review, and once they find it compliant to their safety standards - it will become available for installation via their official software (Ledger Live).
+
+Our app is submitted, and is waiting for the review. However, given the complexity of Beam, it looks unlikely to see Beam accepted anytime soon (as of 2023-01).
+
+Meanwhile our app can be installed as unofficial release. This is called sideloading. Some (but not all!) Ledger devices support this.
+
+### Ledger Nano S
+This device is outdated (discontinued), but we support it. However its very weak performance may impact user experience. It may take minutes (!!) to sign a transaction. Please be patient with it.
+
+### Ledger Nano S Plus
+This is the recommended device. Relatively inexpensive, yet powerful enough. Fully supports our functionality.
+
+### Ledger Nano X
+Unfortunately this device does not support sideloading. Will have to wait until Ledger officially accepts our app.
+
+### Ledger Stax
+No development environment available yet for this device.
+
+## Trezor
+
+According to Trezor they don't consider accepting new coins (not clones of existing ones) to their official release.
+Currently we investigate the possibility to add our app to an unofficial release.
+
+
+# Stable releases
 
 | Release Date| Commit  | Api Ver | Nano S | Nano S Plus | Remarks |
 |---|---|---|---|---|---|
@@ -30,6 +58,3 @@ Desktop wallet can be run with elevated privileges (`sudo`) but this is not reco
 To allow this the following file should be downloaded, and copied `/etc/udev/rules.d` into directory. After the device is re-plugged the new permissions should be in effect.
 * [ledger-hid.zip](https://github.com/BeamMW/app-beam/files/10475866/ledger-hid.zip)
 (unzip it before copying into target directory)
-
-
-
