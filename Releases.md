@@ -25,6 +25,30 @@ No development environment available yet for this device.
 According to Trezor they don't consider accepting new coins (not clones of existing ones) to their official release.
 Currently we investigate the possibility to add our app to an unofficial release.
 
+# Instructions for the host machine
+
+We support Linux, Windows and Mac, i.e. all the platforms on which the Beam Wallet is already supported. No additional tools/prerequisites are required. Just plug the HW wallet, it should be detected by our desktop wallet automatically.
+
+### Note for Linux users
+On Linux, however, the Beam desktop wallet should have appropriate permissions to connect to the HW wallet.
+
+Desktop wallet can be run with elevated privileges (`sudo`) but this is not recommended. Instead it's possible to enable device access for all the users in the system.
+To allow this the following file should be downloaded, and copied `/etc/udev/rules.d` into directory. After the device is re-plugged the new permissions should be in effect.
+* [ledger-hid.zip](https://github.com/BeamMW/app-beam/files/10475866/ledger-hid.zip)
+(unzip it before copying into target directory)
+
+# Installation instructions
+
+Once the Beam app will be officially accepted by Ledger, it'll be possible to install it on the Ledger secure device using the official software (Ledger Live).
+Until then our unofficial release should be installed.
+
+The best and easiest way to do this is using our CLI wallet. It contains the embedded apps for all the supported devices, and allows to install it on any supported device. Just run the following command line:
+
+`beam-wallet hid_install`
+
+It will automatically find the connected supported device, and install the appropriate app on it. This also ensure the embedded app version is fully compatible with the desktop wallet version.
+
+Nevertheless there's an option to download and sideload the app manually, as described in the next section.
 
 # Stable releases
 
@@ -46,15 +70,3 @@ Overall the process of side-loading is documented [here](https://docs.radixdlt.c
 
 (In the future we may develop our utility that implements this without the need to install python).
 
-# Instructions for the host machine
-
-After the Beam app is installed on the Ledger device, it can be plugged into any machine with the Beam desktop wallet (cli and UI).
-The Beam desktop wallet should identify the HW wallet automatically, without any additional software installed.
-
-### Linux
-On Linux, however, the Beam desktop wallet should have appropriate permissions to connect to the HW wallet.
-
-Desktop wallet can be run with elevated privileges (`sudo`) but this is not recommended. Instead it's possible to enable device access for all the users in the system.
-To allow this the following file should be downloaded, and copied `/etc/udev/rules.d` into directory. After the device is re-plugged the new permissions should be in effect.
-* [ledger-hid.zip](https://github.com/BeamMW/app-beam/files/10475866/ledger-hid.zip)
-(unzip it before copying into target directory)
