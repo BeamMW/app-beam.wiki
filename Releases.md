@@ -1,6 +1,6 @@
 # Supported devices
 
-## Ledger
+### Ledger
 
 Ledger allows for 3rd-party developers to develop embedded apps that support custom coins. The app should be submitted for official review, and once they find it compliant to their safety standards - it will become available for installation via their official software (Ledger Live).
 
@@ -8,19 +8,19 @@ Our app is submitted, and is waiting for the review. However, given the complexi
 
 Meanwhile our app can be installed as unofficial release. This is called sideloading. Some (but not all!) Ledger devices support this.
 
-### Ledger Nano S
+#### Ledger Nano S
 This device is outdated (discontinued), but we support it. However its very weak performance may impact user experience. It may take minutes (!!) to sign a transaction. Please be patient with it.
 
-### Ledger Nano S Plus
+#### Ledger Nano S Plus
 This is the recommended device. Relatively inexpensive, yet powerful enough. Fully supports our functionality.
 
-### Ledger Nano X
+#### Ledger Nano X
 Unfortunately this device does not support sideloading. Will have to wait until Ledger officially accepts our app.
 
-### Ledger Stax
+#### Ledger Stax
 No development environment available yet for this device.
 
-## Trezor
+### Trezor
 
 According to Trezor they don't consider accepting new coins (not clones of existing ones) to their official release.
 Currently we investigate the possibility to add our app to an unofficial release.
