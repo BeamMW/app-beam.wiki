@@ -37,6 +37,13 @@ To allow this the following file should be downloaded, and copied `/etc/udev/rul
 * [ledger-hid.zip](https://github.com/BeamMW/app-beam/files/10475866/ledger-hid.zip)
 (unzip it before copying into target directory)
 
+## Consider disabling auto-lock
+
+HW wallets usually auto-lock if idle for some time. This makes sense of course.
+
+However in Beam the HW wallet is used not only to send funds, but also to receive. Hence your desktop wallet won't be able to receive funds while locked.
+To prevent this it's possible to disable device auto-lock.
+
 # Installation instructions
 
 Once the Beam app will be officially accepted by Ledger, it'll be possible to install it on the Ledger secure device using the official software (Ledger Live).
