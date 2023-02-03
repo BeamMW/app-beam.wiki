@@ -56,6 +56,7 @@ Nevertheless there's an option to download and sideload the app manually, as des
 |---|---|---|---|---|---|
 | 2023-01-23| 58704c5cf328c47e8bde59a165c3c1d93d6c7244  | 3 | [download](https://github.com/BeamMW/app-beam/files/10475776/58704c5-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10475779/58704c5-nanosp.zip) | |
 | 2023-01-29| bc7585a346d15061b42d7706f39b68b9b395c573  | 3 | [download](https://github.com/BeamMW/app-beam/files/10529521/bc7585a-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10529522/bc7585a-nanosp.zip) | |
+| 2023-02-03| d00f0fecc7df294986104af3dd57cf38725b44e0  | 3 | [download](https://github.com/BeamMW/app-beam/files/10576697/d00f0fe-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10576696/d00f0fe-nanosplus.zip) | Fixed incorrect endpoint for shielded txs |
 | |   |   |   |   | |
 
 # Installation instructions for Ledger devices
