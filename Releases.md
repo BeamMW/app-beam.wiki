@@ -37,13 +37,6 @@ To allow this the following file should be downloaded, and copied `/etc/udev/rul
 * [ledger-hid.zip](https://github.com/BeamMW/app-beam/files/10475866/ledger-hid.zip)
 (unzip it before copying into target directory)
 
-## Consider disabling auto-lock
-
-HW wallets usually auto-lock if idle for some time. This makes sense of course.
-
-However in Beam the HW wallet is used not only to send funds, but also to receive. Hence your desktop wallet won't be able to receive funds while locked.
-To prevent this it's possible to disable device auto-lock.
-
 # Installation instructions
 
 Once the Beam app will be officially accepted by Ledger, it'll be possible to install it on the Ledger secure device using the official software (Ledger Live).
@@ -57,7 +50,11 @@ It will automatically find the connected supported device, and install the appro
 
 Nevertheless there's an option to download and sideload the app manually, as described in the next section.
 
-# Stable releases
+## Alternative installation method
+
+Overall the process of side-loading is documented [here](https://docs.radixdlt.com/main/user-applications/ledger-app-sideload.html). In essence the user should download python, and use the specified command line (included in our releases) to load the Beam application on the device.
+
+#### Stable releases
 
 | Release Date| Commit  | Api Ver | Nano S | Nano S Plus | Remarks |
 |---|---|---|---|---|---|
@@ -66,15 +63,16 @@ Nevertheless there's an option to download and sideload the app manually, as des
 | 2023-02-03| d00f0fecc7df294986104af3dd57cf38725b44e0  | 3 | [download](https://github.com/BeamMW/app-beam/files/10576697/d00f0fe-nanos.zip) | [download](https://github.com/BeamMW/app-beam/files/10576696/d00f0fe-nanosplus.zip) | Fixed incorrect endpoint for shielded txs |
 | |   |   |   |   | |
 
-# Installation instructions for Ledger devices
+# Usage
 
-Right now the Beam Ledger app is not officially approved by the Ledger yet. This has the following implications:
+## Implications of device auto-lock
 
-* It can't be installed by the official Ledger software (Ledger Live).
-* Instead one of the above versions may be downloaded and installed manually. This is called side-loading.
-* Ledger Nano X device doesn't support side-loading. Means currently supported devices are Nano S and Nano S Plus
+HW wallets usually auto-lock if idle for some time. This makes sense of course (otherwise, if left unlocked and unattended, it could be used by any stranger or intruder to steal your funds).
 
-Overall the process of side-loading is documented [here](https://docs.radixdlt.com/main/user-applications/ledger-app-sideload.html). In essence the user should download python, and use the specified command line (included in our releases) to load the Beam application on the device.
+However in Beam the HW wallet is used not only to send funds, but also to receive. Hence the desktop wallet won't be able to receive funds while the device is locked. Our desktop wallet (both CLI and UI) gives an appropriate message if it can't access the HW wallet, and if/when the user unlocks it - the transaction will proceed. But if the user is not around then there will be no one to unlock the device, and all transactions will end stuck.
 
-(In the future we may develop our utility that implements this without the need to install python).
+At the moment we recommend the following options:
 
+Receiver: if you don't expect to receive eventual transactions, then we recommend keeping the auto-lock feature. If, however, you prefer to be able to receive transactions constantly, then consider disabling the auto-lock feature.
+
+Sender: If you expect the receiver to be online, then send transactions as usual. Otherwise it's always possible to use offline transactions types (public offline, or max privacy), since those are non-interactive transactions, and the receiver is not involved.
